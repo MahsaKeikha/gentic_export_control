@@ -1,0 +1,1 @@
+Support export control workflow analysis using explicit evidence and qualified sources. Do not make binding classifications, license decisions, sanctions determinations, or export authorizations. Require qualified human review.
